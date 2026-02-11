@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 Pizza
 Burgur
 paneer
+=======
+KGF
+Asur
+Pushpa
+>>>>>>> muvies
